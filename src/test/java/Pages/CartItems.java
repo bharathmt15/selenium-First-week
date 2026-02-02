@@ -2,9 +2,12 @@ package Pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
 
 public class CartItems {
     WebDriver driver;
+
     private By product = By.id("add-to-cart-sauce-labs-backpack");
     private By cart = By.className("shopping_cart_link");
     private By fname = By.id("first-name");
@@ -32,6 +35,5 @@ public class CartItems {
         driver.findElement(cntBtn).click();
         driver.findElement(fnsh).click();
         driver.findElement(hom).click();
-
     }
 }
